@@ -1,0 +1,26 @@
+
+---
+
+# 🚫 3. `.gitignore`
+
+```gitignore
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
